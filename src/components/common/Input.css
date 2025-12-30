@@ -1,0 +1,36 @@
+.input-group {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.5rem;
+}
+
+.input-label {
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+    color: var(--color-gold-primary);
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.luxury-input {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid var(--color-grey-dark);
+    color: var(--color-white);
+    padding: 0.75rem 0;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    outline: none;
+    width: 100%;
+    transition: border-color 0.3s ease;
+}
+
+.luxury-input:focus {
+    border-bottom-color: var(--color-gold-primary);
+}
+
+.luxury-input::placeholder {
+    color: rgba(255, 255, 255, 0.3);
+}

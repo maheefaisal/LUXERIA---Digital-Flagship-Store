@@ -1,0 +1,48 @@
+.luxury-btn {
+    padding: 1rem 2.5rem;
+    font-family: var(--font-body);
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 0.875rem;
+    transition: var(--transition-fast);
+    position: relative;
+    overflow: hidden;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-primary {
+    background-color: var(--color-gold-primary);
+    color: var(--color-rich-black);
+    border: 1px solid var(--color-gold-primary);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-gold-dark);
+    border-color: var(--color-gold-dark);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--color-gold-primary);
+    border: 1px solid var(--color-gold-primary);
+}
+
+.btn-outline:hover {
+    background-color: var(--color-gold-primary);
+    color: var(--color-rich-black);
+}
+
+.btn-text {
+    background: transparent;
+    border: none;
+    color: var(--color-white);
+    padding: 0.5rem 0;
+    border-bottom: 1px solid transparent;
+}
+
+.btn-text:hover {
+    border-bottom-color: var(--color-gold-primary);
+}
